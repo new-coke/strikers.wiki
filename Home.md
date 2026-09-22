@@ -18,10 +18,15 @@ ISO/GCM (plain or NKit), CISO and GCZ work. Convert RVZ or WIA to ISO in Dolphin
 
 ## More
 
+- [Controls](Controls)
 - [Texture packs](Texture-packs)
 
 'language' in 'strikers.ini' sets the menu language on the European and Japanese discs: 'english', 'german', 'french', 'spanish', 'italian', or 'japanese' on the Japanese disc.
 
 ## Reporting a problem
 
-Set 'log = 1' in 'strikers.ini' and attach the 'strikers-log.txt' it writes beside the game. If the game gets stuck on a screen, also set 'log_scenes = 1'.
+Open an [issue](https://github.com/new-coke/strikers/issues) and attach 'strikers-log.txt'.
+
+To write one, open the settings app, go to Game > Advanced, set 'log' to 1 (press Add if it isn't listed) and press Save. Then play until the problem happens. The log appears in the game's folder, beside 'strikers.ini'. On the Switch, set 'log = 1' in 'switch/strikers/strikers.ini'.
+
+If the game gets stuck on a screen, also set 'log_scenes' to 1.

@@ -1,6 +1,6 @@
 Use the Linux x86-64 build.
 
-1. In Desktop Mode, unpack 'strikers-linux-x86_64.tar.gz' to a folder you can write to, such as '~/Games/strikers'.
+1. In Desktop Mode, unpack [strikers-linux-x86_64.tar.gz](https://github.com/new-coke/strikers/releases/latest/download/strikers-linux-x86_64.tar.gz) to a folder you can write to, such as '~/Games/strikers'.
 2. Run 'strikers-settings', choose your disc image under Game > Disc Image... and save.
 3. In Steam, choose Games > Add a Non-Steam Game to My Library and add 'strikers'.
 4. Return to Game Mode and start it from your library.

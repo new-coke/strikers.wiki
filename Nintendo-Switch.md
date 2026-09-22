@@ -1,6 +1,6 @@
 Runs as homebrew on custom firmware such as Atmosphère.
 
-1. Unzip 'strikers-switch.zip' to the root of the SD card.
+1. Unzip [strikers-switch.zip](https://github.com/new-coke/strikers/releases/latest/download/strikers-switch.zip) to the root of the SD card.
 2. Put your disc image (ISO/GCM, CISO or GCZ) in 'switch/strikers/'. With several, it uses the first by name. 'data = sdmc:/path/to/image.iso' in 'strikers.ini' loads one from elsewhere.
 3. Hold R while starting any game to open the homebrew menu in title mode, then start Strikers. From the Album (Applet Mode) it runs out of memory.
 
