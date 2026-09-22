@@ -6,6 +6,8 @@ Runs as homebrew on custom firmware such as Atmosphère.
 
 The first launch spends up to two minutes compiling shaders. Saves go in 'switch/strikers/user' and the shader cache in 'switch/strikers/cache'.
 
+Texture packs go in 'switch/strikers/user/mods/textures'. They get 512 MB of memory, and a pack that needs more than that won't load. See [Texture packs](Texture-packs).
+
 Controls follow the Switch 2 NSO release of the game by Nintendo:
 
 | Button | Action |
