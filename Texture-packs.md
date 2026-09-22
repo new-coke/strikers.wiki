@@ -9,4 +9,6 @@ In the settings app, the Open Folder button beside Packs creates the one in your
 
 Dolphin packs work as-is, apart from some DDS formats.
 
+On Switch, texture packs get 512 MB of memory. A pack with lots of high-resolution images can fill it, and anything that doesn't fit shows the original texture. 'texture_cache_mb' in 'strikers.ini' changes the limit, but raising it can easily use up the Switch's memory and crash the game. The game waits for pack textures to load instead of showing the originals first, so a big pack makes loading take longer.
+
 'texture_dump = 1' in 'strikers.ini' dumps PNGs to 'texture_dumps' in the user folder. Put edited copies in 'mods/textures' with the same name and proportions.
