@@ -8,15 +8,15 @@ The first launch spends up to two minutes compiling shaders. Saves go in 'switch
 
 Texture packs go in 'switch/strikers/user/mods/textures'. They get 512 MB of memory, and a pack that needs more than that won't load. See [Texture packs](Texture-packs).
 
-Controls follow the Switch 2 NSO release of the game by Nintendo:
+Default controls:
 
 | Button | Action |
 |---|---|
 | Left Stick | Move |
-| B | Pass; switch character |
-| A | Shoot; slide tackle; clear |
-| L/ZL + B | Lob pass |
-| L/ZL + A | Chip shot |
+| A | Pass; switch character |
+| B | Shoot; slide tackle; clear |
+| L/ZL + A | Lob pass |
+| L/ZL + B | Chip shot |
 | X | Use power-ups |
 | R | Switch power-up items |
 | Y | Fake with the ball; Big Hit without it |
@@ -32,15 +32,22 @@ Single Joy-Con (no right stick):
 | Button | Action |
 |---|---|
 | Stick | Move |
-| Bottom | Pass; switch character |
-| Right | Shoot; slide tackle; clear |
-| SL + Bottom | Lob pass |
-| SL + Right | Chip shot |
+| Right | Pass; switch character |
+| Bottom | Shoot; slide tackle; clear |
+| SL + Right | Lob pass |
+| SL + Bottom | Chip shot |
 | Top | Use power-ups |
 | Stick press | Switch power-up items |
 | Left | Fake with the ball; Big Hit without it |
 | SR + Stick | Turbo run |
 | Minus or + | Pause menu |
+
+Nintendo's own release on Nintendo Switch Online for Switch 2 uses A to shoot and B to pass. To play that way, create 'strikers.ini' as described below and put these lines under '[input]':
+
+    pad_a = b
+    pad_b = a
+
+'pad_a' is GameCube A (shoot) and 'pad_b' is GameCube B (pass). Each value is a button's position on your controller: 'a' is the bottom button, labelled B on Switch controllers; 'b' is the right button, labelled A; 'x' is the left (Y) and 'y' the top (X). This applies to every controller, so a sideways Joy-Con then shoots with Right and passes with Bottom.
 
 For settings, rename 'switch/strikers/strikers.ini.example' to 'strikers.ini' and uncomment what you need:
 
