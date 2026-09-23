@@ -21,6 +21,7 @@ ISO/GCM (plain or NKit), CISO and GCZ work. Convert RVZ or WIA to ISO in Dolphin
 - [Controls](Controls)
 - [Texture packs](Texture-packs)
 - [Troubleshooting](Troubleshooting)
+- [Development](Development)
 
 'language' in 'strikers.ini' sets the menu language on the European and Japanese discs: 'english', 'german', 'french', 'spanish', 'italian', or 'japanese' on the Japanese disc.
 
