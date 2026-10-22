@@ -4,7 +4,6 @@ Clone [the repository](https://github.com/new-coke/strikers) and run everything 
 
 - clang, except for the Switch.
 - CMake 3.25 or newer, Ninja, Python 3 and Git.
-- Optional: FFmpeg's libavcodec, for the movies.
 - Optional: Qt 6.4 or newer, for the settings app.
 
 ## Windows
@@ -12,7 +11,6 @@ Clone [the repository](https://github.com/new-coke/strikers) and run everything 
 1. Install Visual Studio 2022 or its Build Tools, with the Desktop development with C++ workload.
 2. Install [LLVM](https://github.com/llvm/llvm-project/releases), CMake, Ninja, Python 3 (as 'python3'), Git for Windows and 7-Zip, and put them all on 'PATH'.
 3. Optional: install Qt 6.8 for MSVC 2022 64-bit with the Qt online installer.
-4. Optional: for the movies, run './tools/fetch-ffmpeg-windows.sh'.
 
 ## macOS
 
@@ -24,13 +22,10 @@ Clone [the repository](https://github.com/new-coke/strikers) and run everything 
 
         brew install cmake ninja qt
 
-3. Optional: for the movies, run './tools/build-ffmpeg.sh'.
-
 ## Linux and Steam Deck
 
 1. On Ubuntu or Debian, run './tools/install-linux-deps.sh'. On other distributions, install the equivalents of its package list.
 2. Optional: install 'qt6-base-dev'. Ubuntu 22.04's is too old.
-3. Optional: for the movies, run './tools/build-ffmpeg.sh'.
 
 ## Building
 
@@ -66,10 +61,7 @@ The game reads 'strikers.ini' from beside the executable or the current folder, 
 
 This writes 'dist/<name>' and its archive. Set 'QT_PREFIX' to your Qt folder ('/usr' on Linux; macOS finds Homebrew's), or 'SETTINGS=0' to leave the settings app out.
 
-To distribute the archive:
-
-- Build FFmpeg with './tools/build-ffmpeg.sh'. 'package.sh' refuses your Linux distribution's FFmpeg, and Homebrew's is GPL. On Windows, run the script in an MSYS2 shell that has make, diffutils, tar, xz and curl and sees the Windows 'PATH' ('msys2_shell.cmd -msys -use-full-path').
-- On Linux, build the game in an 'ubuntu:22.04' container and set 'STRIKERS_MAX_GLIBC=2.35'. '.github/workflows/release.yml' has the steps.
+To distribute a Linux archive, build the game in an 'ubuntu:22.04' container and set 'STRIKERS_MAX_GLIBC=2.35'. '.github/workflows/release.yml' has the steps.
 
 ## Nintendo Switch
 
@@ -85,7 +77,6 @@ You need Docker and an arm64 host, such as an Apple silicon Mac.
 
         apt-get update && apt-get install -y --no-install-recommends cmake ninja-build python3 git curl xz-utils zip make llvm
         ./tools/fetch-switch-deps.sh
-        ./tools/build-ffmpeg.sh --switch
         CMAKE_TOOLCHAIN_FILE=$PWD/tools/toolchain-switch.cmake ./tools/configure.sh build-switch Release
         ./tools/switch/rebuild.sh build-switch
         ./tools/switch/package.sh build-switch strikers-switch
@@ -127,7 +118,6 @@ For AddressSanitizer, run 'cmake -B build -DSTRIKERS_ASAN=ON' on a configured bu
 
 - '==> LINK FAILED' with nothing under it: 'cmake' isn't on 'PATH'.
 - 'genstubs: refusing to link over ...' after '==> generate stubs': a file failed to compile, two declarations disagree, or a definition is missing. 'tools/genstubs.allow' lists the symbols allowed to become stubs, and 'STRIKERS_ACCEPT_NEW_STUBS=1' links anyway.
-- A 'THP movies' warning while configuring: CMake didn't find FFmpeg, and the movies are left out.
 
 ## Releases
 
