@@ -6,7 +6,7 @@
 
    If the game freezes on a screen rather than crashing, also set 'log_scenes' to 1.
 2. Play until the crash happens again.
-3. Open an [issue](https://github.com/new-coke/strikers/issues) and attach 'strikers-log.txt'. It is in the game's folder beside 'strikers.ini'. Say which release you're on, your disc's region, your operating system, and your graphics card and its driver version.
+3. Open an [issue](https://github.com/new-coke/strikers/issues) and attach 'strikers-log.txt' and any 'strikers-crash-log-<date>.txt', from beside 'strikers.ini': the game's folder, or '~/.config/strikers' for the AppImage. If you've relaunched since the crash, attach 'strikers-log-previous.txt' instead. Say which release you're on, your disc's region, your operating system, and your graphics card and its driver version.
 
 ## The screen stays black
 

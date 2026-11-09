@@ -19,6 +19,8 @@ Default controls on Windows, macOS, Linux and Steam Deck. The keyboard plays as 
 | F11 | Switch between fullscreen and a window |
 | F2 | Show or hide the performance overlay |
 | F1 | Open or close the debug menu |
+| F5 | Open the online panel |
+| F6 | Hold to show IP addresses online |
 | Esc | Quit, from the main menu |
 
 Change keys and buttons on the settings app's Controls tab, which also has stick deadzone, rumble and a stick swap. Button prompts in the game follow whichever keyboard or controller you last used.

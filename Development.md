@@ -59,9 +59,13 @@ The game reads 'strikers.ini' from beside the executable or the current folder, 
 
     ./tools/package.sh build <name>
 
-This writes 'dist/<name>' and its archive. Set 'QT_PREFIX' to your Qt folder ('/usr' on Linux; macOS finds Homebrew's), or 'SETTINGS=0' to leave the settings app out.
+This writes 'dist/<name>' and its archive, with the licence texts in 'licenses'. Set 'QT_PREFIX' to your Qt folder ('/usr' on Linux; macOS finds Homebrew's), or 'SETTINGS=0' to leave the settings app out.
 
 To distribute a Linux archive, build the game in an 'ubuntu:22.04' container and set 'STRIKERS_MAX_GLIBC=2.35'. '.github/workflows/release.yml' has the steps.
+
+For an AppImage, run this on Debian or Ubuntu with 'debian-archive-keyring' installed, on the archive's architecture. It downloads Debian 12's Qt for the settings app.
+
+    ./tools/appimage.sh dist/<name>.tar.gz dist/<name>.AppImage
 
 ## Nintendo Switch
 

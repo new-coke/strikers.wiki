@@ -23,7 +23,8 @@ Default controls:
 | ZR + Left Stick | Turbo run |
 | Right Stick | Fake; throw off an opponent's Superstrike timing |
 | + | Pause menu |
-| Minus | Show or hide the performance overlay |
+| Minus | Open the online panel |
+| Minus + stick press | Show or hide the performance overlay |
 
 Up to four players can mix Pro Controllers, Joy-Con pairs and sideways single Joy-Cons. Add players or split Joy-Cons under HOME > Controllers > Change Grip/Order.
 
